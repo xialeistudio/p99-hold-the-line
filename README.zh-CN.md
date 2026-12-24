@@ -35,6 +35,10 @@ pnpm build      # 生产构建，输出到 dist/
 
 知识卡里的技术结论需要附一手来源。提 PR 前请先运行 `pnpm typecheck` 和 `pnpm test`。贡献内容按 MIT 授权。
 
+## 同类项目
+
+[Server Survival](https://github.com/pshenok/server-survival) 是同类型的开源 3D 游戏，侧重实时生存和容量。P99 是独立的项目，代码、美术和关卡都是自己做的，侧重延迟：请求太慢也算失败。
+
 ## 许可证
 
 [MIT](LICENSE)

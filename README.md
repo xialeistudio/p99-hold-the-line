@@ -35,6 +35,10 @@ Issues and pull requests are welcome, including new levels. Start with:
 
 Technical claims in knowledge cards need a primary source. Run `pnpm typecheck` and `pnpm test` before opening a pull request. Contributions are licensed under MIT.
 
+## Related projects
+
+[Server Survival](https://github.com/pshenok/server-survival) is an open source 3D game in the same genre, built around real-time survival and capacity. P99 is a separate project with its own code, art and levels, and focuses on latency: requests that arrive too late count as failures.
+
 ## License
 
 [MIT](LICENSE)
