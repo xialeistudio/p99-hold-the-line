@@ -1,0 +1,31 @@
+{
+  "name": "p99-hold-the-line",
+  "private": true,
+  "license": "MIT",
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "sim": "tsx tools/sim.ts",
+    "replay": "tsx tools/replay.ts",
+    "playtest": "tsx tools/playtest.ts"
+  },
+  "dependencies": {
+    "@fontsource/titillium-web": "^5.3.1",
+    "pixi.js": "^8.24.0",
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.6",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  },
+  "packageManager": "pnpm@12.30.1"
+}

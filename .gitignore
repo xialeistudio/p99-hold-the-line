@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.wrangler/
+.vite/
+coverage/
+*.log
+.DS_Store
+.env
+.env.*
+.claude/settings.local.json
+.claude/worktrees/
+playlogs/
