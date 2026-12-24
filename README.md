@@ -4,14 +4,16 @@
 
 A wave-based tower defense game about system architecture. Build an architecture under a budget, survive traffic surges, attacks and failures, and learn how real systems stay up.
 
+**Play it in your browser: https://p99.ddhigh.com** (free, no sign-up)
+
+![Building an architecture, a launch surge pushes P99 past the SLO, the error budget runs out, and the postmortem suggests a fix](docs/images/gameplay.gif)
+
 - **Latency is the enemy.** Queues are simulated: P99 climbs long before requests are dropped.
 - **The error budget is your health bar.** Failed requests and slow ones both burn it.
 - **Every wave ends in a postmortem**, with a timeline, causes and action items.
 - **Knowledge cards** explain the real concept behind each level, with sources.
 
 54 levels in 10 chapters: clusters, stability, async processing, change management, observability, data at scale, stream processing, security and multi-tenancy, global multi-region, and AI inference. In English and Simplified Chinese.
-
-**Play it in your browser: https://p99.ddhigh.com** (free, no sign-up)
 
 ## Run it locally
 
