@@ -11,7 +11,7 @@ A wave-based tower defense game about system architecture. Build an architecture
 
 54 levels in 10 chapters: clusters, stability, async processing, change management, observability, data at scale, stream processing, security and multi-tenancy, global multi-region, and AI inference. In English and Simplified Chinese.
 
-The web version will be at https://p99.ddhigh.com (coming soon). Until then, run it locally.
+**Play it in your browser: https://p99.ddhigh.com** (free, no sign-up)
 
 ## Run it locally
 

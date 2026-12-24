@@ -6,7 +6,7 @@ A wave-based system-architecture tower defense game. Players build architectures
 
 ## Current status
 
-**Chapters 1–10 implemented** (54 levels), all in the free, MIT-licensed web version. The finale is not started. Chapters 7–10 were checked by reference plans, exploit searches and a scripted browser pass, but not yet by human playtests. Next: playtest 7–10, then the M1 gaps (audio, analytics, deployment).
+**Chapters 1–10 implemented** (54 levels), all in the free, MIT-licensed web version, live at https://p99.ddhigh.com. The finale is not started. Chapters 7–10 were checked by reference plans, exploit searches and a scripted browser pass, but not yet by human playtests. Next: playtest 7–10, then the M1 gaps (audio, analytics).
 
 ## Language
 

@@ -24,9 +24,9 @@ pnpm dlx wrangler pages deploy dist --project-name p99-hold-the-line --branch pr
 
 If wrangler is not logged in, ask the user to run `! pnpm dlx wrangler login` themselves.
 
-## First-time setup
+## First-time setup (done on 2026-12-24; steps 1-3)
 
-1. Create the project: `pnpm dlx wrangler pages project create p99-hold-the-line --production-branch main`.
+1. Create the project: `pnpm dlx wrangler pages project create p99-hold-the-line --production-branch main --force` (without `--force`, recent wrangler versions create a Worker instead; later deploys do not need it).
 2. Deploy once (above), then confirm the `*.pages.dev` URL works.
 3. Custom domain `p99.ddhigh.com`: the `ddhigh.com` zone is already on Cloudflare. Adding a custom domain is done in the Cloudflare dashboard (Workers & Pages → p99-hold-the-line → Custom domains → Set up a custom domain). Walk the user through it; don't guess API calls.
 4. Enable Cloudflare Web Analytics for the Pages project (dashboard → the project → Metrics/Web Analytics) to track popularity.
